@@ -1,5 +1,8 @@
 This is NotAZebra , the creator of this website.
 
+![Utlimatrix picture](UltimatrixThumbnail.png)
+
+
 # About this website!
 - This website is all about ULTRIMATIX , the device that Ben uses to transform into aliens .
 - The website includes informations about : > The Ultimatrix and its lower degraded version The Omnitrix 
