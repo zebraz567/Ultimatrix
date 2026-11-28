@@ -25,6 +25,7 @@ This is NotAZebra , the creator of this website.
 
 # AI disclosure :
 - Didn't use AI at all for html but used a bit only to debug some problems in animations in css!
+- Used ai to remove the background from some images( canva ai)
 
 # How to setup :
   1. Download or clone the project: ``` git clone [your-repository-link] ```
