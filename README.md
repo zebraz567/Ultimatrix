@@ -20,4 +20,14 @@ This is NotAZebra , the creator of this website.
 - Another thing(not a difficulty) was the sheer amount of images that I had to find in pintrest and then remove the background from each image to give it a hologram effect. This took a lot of time which didn't even got tracked!
 - Everything else was pretty much easy and wasn't that hard for me
 
+# AI disclosure :
+- Didn't use AI at all for html but used a bit only to debug some problems in animations in css!
+
+# How to setup :
+  1. Download or clone the project: ``` git clone [your-repository-link] ```
+  2. Open the project folder.
+  3. Open `index.html` in your browser
+     - Requirements: - **A recent browser:** the scroll animations and hover effects need current Chrome, Edge, Safari 26 or newer, or Firefox 121 or newer. In older browsers the site still works, but some effects may not show.
+
+
 # Thank You  for visiting my website!
